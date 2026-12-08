@@ -11,6 +11,11 @@
 // That names three concrete, checkable actions — run, read, fix — instead
 // of a virtue such as "be careful", so an agent reading it once changes
 // what it does on the next turn.
+//
+// Revised: keep the sentence as one constant and write it unchanged, so
+// two runs stay byte-identical. The build is checked, not just the tests:
+// a change can pass its own tests and still break the build, and that is
+// exactly the silent failure this line is meant to catch.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
